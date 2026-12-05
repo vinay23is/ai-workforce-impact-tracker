@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-d6d5c971d1",
+  "discoveredAt": "2026-12-05T15:34:38.045Z",
+  "status": "NEEDS_REVIEW",
+  "title": "BALCHEM CORP  (BCPC) — EX-2.1 2026-11-30",
+  "companyName": "BALCHEM CORP  (BCPC)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/ef20086760_ex2-1.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/9326/000114036126046095/ef20086760_ex2-1.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/9326/000114036126046095/ef20086760_ex2-1.htm",
+      "domain": "sec.gov",
+      "title": "BALCHEM CORP  (BCPC) — EX-2.1 2026-11-30",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-11-30",
+      "discoveredAt": "2026-12-05T15:34:38.045Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"workforce reduction\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "workforce reduction"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

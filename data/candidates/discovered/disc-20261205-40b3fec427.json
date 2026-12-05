@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-40b3fec427",
+  "discoveredAt": "2026-12-05T15:34:36.701Z",
+  "status": "NEEDS_REVIEW",
+  "title": "HORMEL FOODS CORP /DE/  (HRL) — 10-K 2026-12-03",
+  "companyName": "HORMEL FOODS CORP /DE/  (HRL)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+      "domain": "sec.gov",
+      "title": "HORMEL FOODS CORP /DE/  (HRL) — 10-K 2026-12-03",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-03",
+      "discoveredAt": "2026-12-05T15:34:36.701Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

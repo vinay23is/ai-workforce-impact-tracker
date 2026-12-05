@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-7ef2a850eb",
+  "discoveredAt": "2026-12-05T15:34:38.045Z",
+  "status": "NEEDS_REVIEW",
+  "title": "DESCARTES SYSTEMS GROUP INC  (DSGX) — EX-99.1 2026-12-04",
+  "companyName": "DESCARTES SYSTEMS GROUP INC  (DSGX)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1050140/000092963826004568/exhibit99-1.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1050140/000092963826004568/exhibit99-1.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1050140/000092963826004568/exhibit99-1.htm",
+      "domain": "sec.gov",
+      "title": "DESCARTES SYSTEMS GROUP INC  (DSGX) — EX-99.1 2026-12-04",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-04",
+      "discoveredAt": "2026-12-05T15:34:38.045Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"workforce reduction\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "workforce reduction"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-9bde1eb4bf",
+  "discoveredAt": "2026-12-05T15:34:38.044Z",
+  "status": "NEEDS_REVIEW",
+  "title": "Salesforce, Inc.  (CRM) — 10-Q 2026-12-03",
+  "companyName": "Salesforce, Inc.  (CRM)",
+  "possibleCompanyId": "salesforce",
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+      "domain": "sec.gov",
+      "title": "Salesforce, Inc.  (CRM) — 10-Q 2026-12-03",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-03",
+      "discoveredAt": "2026-12-05T15:34:38.044Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"workforce reduction\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "workforce reduction"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

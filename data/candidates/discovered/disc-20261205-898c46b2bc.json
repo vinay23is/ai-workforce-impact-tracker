@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-898c46b2bc",
+  "discoveredAt": "2026-12-05T15:34:36.701Z",
+  "status": "NEEDS_REVIEW",
+  "title": "Lycia Therapeutics, Inc.  (LYCA) — 10-Q 2026-12-02",
+  "companyName": "Lycia Therapeutics, Inc.  (LYCA)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1806540/000162828026076820/lyca-20260930.htm",
+      "domain": "sec.gov",
+      "title": "Lycia Therapeutics, Inc.  (LYCA) — 10-Q 2026-12-02",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-02",
+      "discoveredAt": "2026-12-05T15:34:36.701Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

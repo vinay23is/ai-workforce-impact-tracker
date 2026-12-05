@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261205-bb7ae6ea73",
+  "discoveredAt": "2026-12-05T15:34:38.044Z",
+  "status": "NEEDS_REVIEW",
+  "title": "Vestis Corp  (VSTS) — 10-K 2026-12-01",
+  "companyName": "Vestis Corp  (VSTS)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076330/vsts-20261002.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076330/vsts-20261002.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1967649/000162828026076330/vsts-20261002.htm",
+      "domain": "sec.gov",
+      "title": "Vestis Corp  (VSTS) — 10-K 2026-12-01",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-01",
+      "discoveredAt": "2026-12-05T15:34:38.044Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"workforce reduction\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "workforce reduction"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}
