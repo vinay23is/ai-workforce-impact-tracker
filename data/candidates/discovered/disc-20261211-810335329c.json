@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261211-810335329c",
+  "discoveredAt": "2026-12-11T23:23:52.937Z",
+  "status": "NEEDS_REVIEW",
+  "title": "NU SKIN ENTERPRISES, INC.  (NUS) — EX-2.1 2026-12-09",
+  "companyName": "NU SKIN ENTERPRISES, INC.  (NUS)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_ex2-1.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_ex2-1.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_ex2-1.htm",
+      "domain": "sec.gov",
+      "title": "NU SKIN ENTERPRISES, INC.  (NUS) — EX-2.1 2026-12-09",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-09",
+      "discoveredAt": "2026-12-11T23:23:52.937Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

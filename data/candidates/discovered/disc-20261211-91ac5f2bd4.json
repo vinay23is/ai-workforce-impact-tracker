@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261211-91ac5f2bd4",
+  "discoveredAt": "2026-12-11T23:23:52.937Z",
+  "status": "NEEDS_REVIEW",
+  "title": "Yext, Inc.  (YEXT) — 10-Q 2026-12-08",
+  "companyName": "Yext, Inc.  (YEXT)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1614178/000162828026077812/yext-20261031.htm",
+      "domain": "sec.gov",
+      "title": "Yext, Inc.  (YEXT) — 10-Q 2026-12-08",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-08",
+      "discoveredAt": "2026-12-11T23:23:52.937Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}
