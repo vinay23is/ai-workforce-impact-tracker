@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20261226-cbb5219c29",
+  "discoveredAt": "2026-12-26T12:57:53.800Z",
+  "status": "NEEDS_REVIEW",
+  "title": "Irenic Acquisition Corp.  (IACQ, IACQU, IACQW) — EX-2.1 2026-12-21",
+  "companyName": "Irenic Acquisition Corp.  (IACQ, IACQU, IACQW)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_ex2-1.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_ex2-1.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/2122505/000110465926139299/tm2632156d1_ex2-1.htm",
+      "domain": "sec.gov",
+      "title": "Irenic Acquisition Corp.  (IACQ, IACQU, IACQW) — EX-2.1 2026-12-21",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-21",
+      "discoveredAt": "2026-12-26T12:57:53.800Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}

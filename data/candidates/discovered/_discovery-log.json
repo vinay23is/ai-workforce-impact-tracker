@@ -1,0 +1,21 @@
+{
+  "lastDiscoveryRun": "2026-12-26T12:58:01.302Z",
+  "today": "2026-12-26",
+  "providerResults": [
+    {
+      "provider": "sec-edgar-fts",
+      "enabled": true,
+      "ok": true,
+      "items": 13,
+      "error": null
+    },
+    {
+      "provider": "gdelt-doc",
+      "enabled": false,
+      "ok": true,
+      "items": 0,
+      "error": null
+    }
+  ],
+  "newCandidates": 13
+}
