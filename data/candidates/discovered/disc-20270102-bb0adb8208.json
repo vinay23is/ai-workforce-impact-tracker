@@ -1,0 +1,40 @@
+{
+  "candidateId": "disc-20270102-bb0adb8208",
+  "discoveredAt": "2027-01-02T13:38:54.114Z",
+  "status": "NEEDS_REVIEW",
+  "title": "SIM Acquisition Corp. I  (SIMA, SIMAU, SIMAW) — EX-2.1 2026-12-31",
+  "companyName": "SIM Acquisition Corp. I  (SIMA, SIMAU, SIMAW)",
+  "possibleCompanyId": null,
+  "reportedJobs": null,
+  "reportedUSJobs": null,
+  "announcementDate": null,
+  "sourceUrls": [
+    "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134192/ea031686201ex2-1.htm"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134192/ea031686201ex2-1.htm",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/2014982/000121390026134192/ea031686201ex2-1.htm",
+      "domain": "sec.gov",
+      "title": "SIM Acquisition Corp. I  (SIMA, SIMAU, SIMAW) — EX-2.1 2026-12-31",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-12-31",
+      "discoveredAt": "2027-01-02T13:38:54.114Z",
+      "provider": "sec-edgar-fts",
+      "sourceType": "regulatory_filing",
+      "snippet": null
+    }
+  ],
+  "matchedQueries": [
+    "\"artificial intelligence\" \"reduction in force\""
+  ],
+  "matchedKeywords": [
+    "artificial intelligence",
+    "reduction in force"
+  ],
+  "possibleDuplicateOf": [],
+  "suggestedAttribution": null,
+  "suggestedConfidence": null,
+  "suggestedReductionMechanism": null,
+  "reviewNotes": "Auto-discovered via sec-edgar-fts. This is a keyword/discovery match only and does NOT establish that AI caused any workforce change. A human must verify the primary source and determine attribution before promotion."
+}
